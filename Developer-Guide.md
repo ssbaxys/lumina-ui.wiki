@@ -1,11 +1,8 @@
+
 This guide is for mod authors who want to build interfaces with Lumina UI: how to add the library, open your first
-screen, what the API is made of and how to extend it. Русская версия: [API.md](Руководство-разработчика).
+screen, what the API is made of and how to extend it. Русская версия: [[Установка]].
 
-In-depth references (in Russian, with code examples that read the same in any language):
-
-- [STYLING.md](Оформление-и-виджеты) — colors, gradients, themes, animations, effects, Markdown, every widget, HUD, inventory, 3D;
-- [MARKUP.md](HTML-и-CSS) — interfaces in HTML and CSS with logic bindings;
-- [ARCHITECTURE.md](Архитектура) — how the library works inside.
+The Russian wiki pages (see the sidebar) go deeper into each topic, with more code examples.
 
 ## Contents
 
@@ -225,7 +222,6 @@ theme.edit("button", b -> b.set(Styles.BORDER_WIDTH, 1f));   // extend a class s
 ```
 
 Everything about colors (RGB, HSV, HSL, OKLCH), gradients, blend modes, backdrop blur, NineSlice and style
-properties is in [STYLING.md](Оформление-и-виджеты).
 
 ## Data and signals
 
@@ -288,7 +284,6 @@ x.animateTo(100);
 ```
 
 23 easing curves (`Easing`), `cubicBezier`, `steps`, springs. Vanilla effects (fire, explosions, TNT, snow,
-particles) come from the `FxLayer` layer and `VanillaFx`, see [STYLING.md](Оформление-и-виджеты).
 
 ## Widget catalog
 
@@ -305,8 +300,6 @@ particles) come from the `FxLayer` layer and `VanillaFx`, see [STYLING.md](Оф�
 | Game | `Slot`, `SlotGrid`, `SlotGroup`, `InventoryPanel`, `EntityView`, `ItemView`, `BlockMap`, `BlockModel`, `StructurePreview`, `MiniMap`, `WorldMap` |
 | Decoration | `Backdrop` (live wallpapers), `FxLayer` (effects), `ThemeEditor`, `LanguageButton` |
 | HUD | `Hud`, `SegmentedBar`, `RadialGauge`, `BossBar`, `TimerDisplay`, `Toast`, `NotificationFeed` |
-
-Code examples for each are in [STYLING.md](Оформление-и-виджеты) and on the showcase pages in `testmod-common/`.
 
 ## HTML and CSS
 
@@ -331,7 +324,7 @@ UiElement screen = MarkupView.resource("mymod:ui/settings.html", new Bindings()
 ```
 
 Files live in `assets/<mod>/...` and can be overridden by resource packs. All tags, CSS properties, actions and form
-validation are in [MARKUP.md](HTML-и-CSS).
+validation are in [the HTML and CSS page](HTML-и-CSS) (in Russian).
 
 ## Languages
 
@@ -365,8 +358,7 @@ hud.feed().post("minecraft:diamond", "+1 diamond", Toast.SUCCESS);
 ```
 
 `GameData` provides live game signals: health, food, armor, air, experience, position, biome, FPS and more.
-An empty HUD costs nothing. Details: the HUD section of [STYLING.md](Оформление-и-виджеты).
-
+An empty HUD costs nothing.
 ## Server-synced container screens
 
 Your own chest, furnace or machine with a Lumina screen, owned by the server just like a vanilla chest.
@@ -388,8 +380,7 @@ LuminaMenuScreen.register(CHEST, menu -> new UiRoot(InventoryPanel.chest(menu.ti
 ```
 
 The game syncs the slots, numbers go through `DataSlot`, and your own buttons use `menu.sendAction(id, value)` with no
-custom network channel. Details: the container screens section of [STYLING.md](Оформление-и-виджеты).
-
+custom network channel.
 ## Config screen
 
 ```java
