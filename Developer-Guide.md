@@ -1,8 +1,8 @@
+> This is the whole guide on one page. The same content, split into topics with more examples, starts at [[English home|English]].
+
 
 This guide is for mod authors who want to build interfaces with Lumina UI: how to add the library, open your first
-screen, what the API is made of and how to extend it. Русская версия: [[Установка]].
-
-The Russian wiki pages (see the sidebar) go deeper into each topic, with more code examples.
+screen, what the API is made of and how to extend it. Русская версия: [[Главная|Home]].
 
 ## Contents
 
@@ -221,8 +221,6 @@ theme.set(Tokens.MOTION, 0f);           // turn off transition animations
 theme.edit("button", b -> b.set(Styles.BORDER_WIDTH, 1f));   // extend a class style
 ```
 
-Everything about colors (RGB, HSV, HSL, OKLCH), gradients, blend modes, backdrop blur, NineSlice and style
-
 ## Data and signals
 
 ```java
@@ -283,7 +281,7 @@ AnimatedFloat x = new AnimatedFloat(root.animator(), 0).spring(Spring.BOUNCY);  
 x.animateTo(100);
 ```
 
-23 easing curves (`Easing`), `cubicBezier`, `steps`, springs. Vanilla effects (fire, explosions, TNT, snow,
+23 easing curves (`Easing`), `cubicBezier`, `steps`, springs.
 
 ## Widget catalog
 
@@ -323,8 +321,7 @@ UiElement screen = MarkupView.resource("mymod:ui/settings.html", new Bindings()
 </column>
 ```
 
-Files live in `assets/<mod>/...` and can be overridden by resource packs. All tags, CSS properties, actions and form
-validation are in [the HTML and CSS page](HTML-и-CSS) (in Russian).
+Files live in `assets/<mod>/...` and can be overridden by resource packs.
 
 ## Languages
 
@@ -358,7 +355,7 @@ hud.feed().post("minecraft:diamond", "+1 diamond", Toast.SUCCESS);
 ```
 
 `GameData` provides live game signals: health, food, armor, air, experience, position, biome, FPS and more.
-An empty HUD costs nothing.
+An empty HUD costs nothing. 
 ## Server-synced container screens
 
 Your own chest, furnace or machine with a Lumina screen, owned by the server just like a vanilla chest.
@@ -380,7 +377,7 @@ LuminaMenuScreen.register(CHEST, menu -> new UiRoot(InventoryPanel.chest(menu.ti
 ```
 
 The game syncs the slots, numbers go through `DataSlot`, and your own buttons use `menu.sendAction(id, value)` with no
-custom network channel.
+custom network channel. 
 ## Config screen
 
 ```java

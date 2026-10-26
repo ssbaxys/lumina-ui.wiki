@@ -1,6 +1,6 @@
 **Lumina UI** — библиотека для красивых, быстрых и гибких интерфейсов в модах Minecraft. Forge 1.20.1 и NeoForge 1.21.1, один API для обеих версий.
 
-> **English:** the full developer guide is on one page: [[Developer Guide|Developer-Guide]].
+> 🇬🇧 **English version:** [[English]]
 
 ## С чего начать
 
